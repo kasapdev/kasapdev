@@ -28,7 +28,7 @@ jobs:
           pinned_count: '6'
           language_count: '6'
           count_groups: |
-            offline web tools = suffix:-pro
+            browser utilities = suffix:-pro
             Rust & Go libraries = prefix:rs-, prefix:go-
             PHP & Java libraries = prefix:php-, prefix:java-
             TypeScript tool repos = prefix:kasap-+language:TypeScript
