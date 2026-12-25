@@ -1,108 +1,119 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/banner-mobile-light.svg">
+  <source media="(max-width: 640px)" srcset="assets/banner-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner.svg" alt="Kayra, kasapdev — backend, infrastructure and developer tools" width="100%">
+</picture>
 
-<img src="assets/banner.svg" alt="kasapdev — backend and full-stack developer" width="100%">
+<p align="center">
+  <a href="#what-i-build">Focus</a> ·
+  <a href="#selected-work">Selected work</a> ·
+  <a href="#engineering-stack">Stack</a> ·
+  <a href="#project-directory">Project directory</a> ·
+  <a href="#github-snapshot">Activity</a> ·
+  <a href="#contact">Contact</a>
+</p>
 
-<br>
+# Hi, I’m Kayra.
 
-[Projects](#flagship-projects) · [Rust & Go](#rust--go-from-scratch) · [Backend libs](#backend-libraries) · [AI & tooling](#ai--dev-tooling) · [Web tools](#web-tools) · [Stack](#tech-stack) · [Stats](#live-stats)
+**Backend & full-stack developer based in Türkiye. Founder of [VitrinX](https://vitrinx.net).**
 
-<br>
+I build APIs, game-server systems and the tools that keep them running. My work spans
+**MTA / FiveM platforms, hosting infrastructure, developer utilities and small libraries**
+in TypeScript, PHP, Java, Rust and Go.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-kasapdev.com.tr-6366f1?style=for-the-badge&labelColor=1a1b2e)](https://kasapdev.com.tr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kayrakasapoglu-0a66c2?style=for-the-badge&labelColor=1a1b2e)](https://www.linkedin.com/in/kayrakasapoglu)
-[![Instagram](https://img.shields.io/badge/Instagram-kayraksp-e1306c?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1a1b2e)](https://instagram.com/kayraksp)
-[![Discord](https://img.shields.io/badge/Discord-kasapdev-5865f2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1b2e)](https://discord.com/users/kasapdev)
+I like clear boundaries, understandable data flows and software I can inspect and maintain.
+The repositories below range from practical applications to focused systems experiments.
 
-[![Followers](https://img.shields.io/github/followers/kasapdev?style=flat-square&color=6366f1&labelColor=1a1b2e&label=Followers)](https://github.com/kasapdev?tab=followers)
-[![Stars](https://img.shields.io/github/stars/kasapdev?style=flat-square&color=8b5cf6&labelColor=1a1b2e&label=Total+Stars)](https://github.com/kasapdev)
+**[Portfolio ↗](https://kasapdev.com.tr)** &nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/kayrakasapoglu)** &nbsp; **[Browse repositories ↗](https://github.com/kasapdev?tab=repositories)**
 
-</div>
+## What I build
 
-<br>
-
-## Hi, I'm Kayra
-
-I build the parts of a system you only notice when they break: **game-server backends, APIs, hosting infrastructure**, and the low-level data structures underneath them. Day to day that means **PHP, JavaScript, Java and Node.js**: layered architecture, RESTful API design, careful **MySQL** schema work (indexing, normalization trade-offs, query optimization) and production-grade third-party integrations (OAuth, JWT, rate limiting, proper error handling).
-
-My deepest specialty is **game-server platforms (MTA, FiveM)**: low-latency event-driven systems, real-time data sync and high-concurrency modules such as economy/inventory systems and security layers. On the side I write **zero-dependency libraries** in Rust, Go, PHP and Java, because it's the fastest way to really understand how things work. I'm 18, comfortable with Linux administration and Git, and used to owning a project end-to-end from requirements to production.
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <b><a href="https://s16bilisim.com.tr">S16 Bilişim</a></b><br><sub>BACKEND &amp; GAME-SERVER TOOLING</sub><br><br>
-      Performance profiling and load balancing designed in from day one, not bolted on later.
-    </td>
-    <td width="33%" valign="top">
-      <b><a href="https://vitrinx.net">VitrinX</a></b><br><sub>FOUNDER · SINCE JULY 2026</sub><br><br>
-      An ecosystem for business visibility: ad marketplace, business directory and smart search infrastructure.
-    </td>
-    <td width="33%" valign="top">
-      <b><a href="https://berilis.com">Berilis Hosting</a></b><br><sub>HOSTING &amp; INFRA CONSULTING</sub><br><br>
-      VDS/VPS process management (PM2, systemd) and deployment automation.
-    </td>
-  </tr>
-</table>
-
-<sub>Previously: **CEO @ Ocean Bilişim**, leading product architecture, infra scaling, uptime optimization, monitoring and failover. **Open to collaboration, projects and career opportunities.**</sub>
-
-<br>
-
-<div align="center">
+| Area | Work I focus on |
+|:---|:---|
+| **Backend systems** | REST APIs, application architecture, integrations, MySQL and data modeling. |
+| **Game-server platforms** | MTA / FiveM modules, event-driven services and server-side tooling. |
+| **Infrastructure** | Linux services, process supervision, hosting operations and deployment automation. |
+| **Libraries & tools** | Storage and distributed-systems experiments, standalone libraries and browser utilities. |
 
 <!--COUNTS:START-->
 | **45** | **23** | **15** | **12** |
 |:---:|:---:|:---:|:---:|
-| offline web tools | Rust & Go libraries | PHP & Java libraries | TypeScript tool repos |
+| browser utilities | Rust & Go libraries | PHP & Java libraries | TypeScript tool repos |
 <!--COUNTS:END-->
 
-</div>
+<sub>Repository groups count original public repositories, excluding forks. Counts and activity are maintained by my profile workflow.</sub>
 
----
-
-## Flagship Projects
+## Selected work
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/kasapdev/kasap-ai-tools">kasap-ai-tools</a></b><br>
-      Shared Claude-agent core plus a Discord support bot, Roblox/Godot design assistant, logistics SDK, listing optimizer, PDF invoice extractor and LLM cost tracker.<br><br>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-    </td>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/kasapdev/server-warden">server-warden</a></b><br>
-      Self-hosted process supervisor with a live dashboard for game servers, bots and workers: auto-restart with backoff, resource monitoring, log tailing, scheduled backups.<br><br>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-    </td>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/kasapdev/rs-lsmtree">rs-lsmtree</a></b><br>
-      A simplified but correct LSM-tree key-value store: on-disk SSTable format, tombstone deletes and compaction. No dependencies.<br><br>
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/kasapdev/rs-raftlite">rs-raftlite</a></b><br>
-      A scoped-down, deterministically simulated core of Raft consensus: leader election and log replication.<br><br>
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-    </td>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/kasapdev/kasap-hosting-infra-tools">kasap-hosting-infra-tools</a></b><br>
-      Uptime dashboard, cPanel migration helper, SSL renewal watcher and nginx config linter, built from real shared/game-server hosting work.<br><br>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-    </td>
-    <td width="33%" valign="top">
-      <b><a href="https://kasapdev.github.io/json-formatter-pro/">JSON Formatter Pro</a></b><br>
-      The tool I reach for most: beautify, minify and validate JSON with syntax highlighting. Runs 100% offline. <a href="https://github.com/kasapdev/json-formatter-pro">Source</a>.<br><br>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/kasapdev/server-warden">Server Warden</a></h3>
+  <p><strong>Operate long-running services.</strong></p>
+  <p>A self-hosted supervisor and dashboard for game servers, bots and workers. Restart policies, resource monitoring, logs and scheduled backups.</p>
+  <p><sub>TypeScript · operations</sub></p>
+  <p><a href="https://github.com/kasapdev/server-warden">Explore repository ↗</a></p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/kasapdev/rs-lsmtree">LSM-tree store</a></h3>
+  <p><strong>Understand the storage engine.</strong></p>
+  <p>A dependency-free Rust key-value store with SSTables, tombstone deletes and compaction. An implementation of the storage concepts I want to understand.</p>
+  <p><sub>Rust · storage</sub></p>
+  <p><a href="https://github.com/kasapdev/rs-lsmtree">Explore repository ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/kasapdev/kasap-ai-tools">Kasap AI Tools</a></h3>
+  <p><strong>Connect AI to practical workflows.</strong></p>
+  <p>A shared agent core with Discord support, game-development assistance, logistics tools and e-commerce utilities.</p>
+  <p><sub>TypeScript · AI tooling</sub></p>
+  <p><a href="https://github.com/kasapdev/kasap-ai-tools">Explore repository ↗</a></p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/kasapdev/rs-raftlite">Raft Lite</a></h3>
+  <p><strong>Explore distributed coordination.</strong></p>
+  <p>A scoped, deterministically simulated Raft core focused on leader election and log replication.</p>
+  <p><sub>Rust · distributed systems</sub></p>
+  <p><a href="https://github.com/kasapdev/rs-raftlite">Explore repository ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/kasapdev/kasap-hosting-infra-tools">Hosting &amp; infrastructure</a></h3>
+  <p><strong>Make infrastructure easier to run.</strong></p>
+  <p>Uptime monitoring, cPanel migration assistance, certificate renewal tracking and nginx configuration checks.</p>
+  <p><sub>TypeScript · infrastructure</sub></p>
+  <p><a href="https://github.com/kasapdev/kasap-hosting-infra-tools">Explore repository ↗</a></p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/kasapdev/json-formatter-pro">JSON Formatter Pro</a></h3>
+  <p><strong>Keep everyday tools close.</strong></p>
+  <p>Format, validate and inspect JSON in the browser with syntax highlighting. A small utility with a direct, usable interface.</p>
+  <p><sub>JavaScript · browser utility</sub></p>
+  <p><a href="https://github.com/kasapdev/json-formatter-pro">Explore repository ↗</a> · <a href="https://kasapdev.github.io/json-formatter-pro/">Open tool ↗</a></p>
+</td>
+</tr>
 </table>
 
----
+## Engineering stack
 
-## Rust & Go, from scratch
+| Layer | Technologies |
+|:---|:---|
+| **Application development** | `TypeScript` `JavaScript` `Node.js` `PHP` `Java` |
+| **Systems & game servers** | `Rust` `Go` `Lua` `MTA` `FiveM` |
+| **Data & operations** | `MySQL` `Linux` `nginx` `systemd` `PM2` |
+| **Delivery** | `Git` `GitHub Actions` `pnpm` `Automated tests` |
 
-*Real implementations of the algorithms behind Redis, LevelDB, Dynamo and Raft, with no dependencies and real tests, not toy wrappers.*
+## Project directory
+
+<details>
+<summary><strong>Systems & backend libraries</strong> — Rust, Go, PHP and Java</summary>
+
+### Rust & Go
+
+Storage, search, caching, concurrency and distributed-systems experiments.
 
 **Rust** · 15 repos
 
@@ -142,11 +153,10 @@ My deepest specialty is **game-server platforms (MTA, FiveM)**: low-latency even
 
 </details>
 
----
 
-## Backend Libraries
+### PHP & Java
 
-*Zero-dependency, tested libraries with no framework required. PHP verified with a hand-written test harness (SQLite for DB-backed tests); Java verified with plain `javac`/`java`, no Maven or Gradle.*
+Focused backend libraries with small APIs and standalone test harnesses.
 
 <details>
 <summary><b>PHP 8.1+</b> · 8 libraries</summary>
@@ -183,11 +193,14 @@ My deepest specialty is **game-server platforms (MTA, FiveM)**: low-latency even
 
 </details>
 
----
+</details>
 
-## AI & Dev Tooling
+<details>
+<summary><strong>AI, automation & development tools</strong> — agents, SDKs and infrastructure</summary>
 
-*A separate suite of real, working TypeScript/Node tools: Claude-agent apps, CLIs, SDKs and bots. pnpm workspaces, MIT licensed, CI on every repo.*
+### AI, automation & development
+
+TypeScript and Node.js projects for agents, SDKs, hosting and day-to-day development.
 
 | Repo | What it does |
 |------|--------------|
@@ -204,11 +217,14 @@ My deepest specialty is **game-server platforms (MTA, FiveM)**: low-latency even
 | **[kasap-data-viz-tools](https://github.com/kasapdev/kasap-data-viz-tools)** | CSV-to-dashboard, log parser/summarizer, JSON Schema diff visualizer |
 | **[kasap-profile-tools](https://github.com/kasapdev/kasap-profile-tools)** | Curated awesome-list + the GitHub Action that regenerates this profile |
 
----
+</details>
 
-## Web Tools
+<details>
+<summary><strong>Browser utilities</strong> — explore tools and live demos</summary>
 
-*45 standalone tools, all dependency-free and 100% offline, built with pure HTML, CSS and vanilla JS. Every demo below is live. The first 8 are bundled in [web-utility-suite](https://github.com/kasapdev/web-utility-suite).*
+### Browser utilities
+
+Individual browser utilities with source code and demos. Features and network requirements are documented in each repository.
 
 <details>
 <summary><b>Developer Utilities</b> · 11 tools</summary>
@@ -325,41 +341,16 @@ My deepest specialty is **game-server platforms (MTA, FiveM)**: low-latency even
 
 </details>
 
+</details>
 
----
+## GitHub snapshot
 
-## Tech Stack
-
-<div align="center">
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white)
-
-</div>
-
----
-
-## Live Stats
-
-_Regenerated automatically every day via [kasap-profile-tools](https://github.com/kasapdev/kasap-profile-tools): real GitHub API data, no third-party image services._
+<sub>Generated from GitHub API data by <a href="https://github.com/kasapdev/kasap-profile-tools">kasap-profile-tools</a>. Language shares describe repository bytes, not a measure of proficiency.</sub>
 
 <!--STATS:START-->
 | Metric | Value |
 | --- | --- |
-| Public repositories | 115 |
+| Public repositories | 123 |
 | Total stars | 45 |
 
 **Top languages (by bytes across public repos):**
@@ -374,24 +365,29 @@ _Regenerated automatically every day via [kasap-profile-tools](https://github.co
 | PHP | 4.5% |
 <!--STATS:END-->
 
-### Recent Activity
+<details>
+<summary><strong>Recently updated public projects</strong></summary>
 
 <!--RECENT:START-->
-- **[kasapdev](https://github.com/kasapdev/kasapdev)** — last pushed 2026-12-16 — GitHub profile README - kasapdev
-- **[java-retry](https://github.com/kasapdev/java-retry)** — last pushed 2026-09-20 — Fluent retry utility for Java with exponential backoff, jitter, and selective retrying by exception type. Zero-dependency, pure Java 17, no build tool required.
-- **[java-simple-cache](https://github.com/kasapdev/java-simple-cache)** — last pushed 2026-09-20 — Thread-safe generic LRU cache with per-entry TTL support for Java. Zero-dependency, pure Java 17, no build tool required.
-- **[php-micro-router](https://github.com/kasapdev/php-micro-router)** — last pushed 2026-09-20 — A tiny, zero-dependency PHP router with route groups, named parameters, and onion-style middleware. Zero-dependency PHP 8.1+ library.
-- **[php-cache-lite](https://github.com/kasapdev/php-cache-lite)** — last pushed 2026-09-20 — A lightweight, dependency-free PSR-16-shaped caching library for PHP with in-memory and file-based backends. Zero-dependency PHP 8.1+ library.
+- **[markdown-notepad-pro](https://github.com/kasapdev/markdown-notepad-pro)** — last pushed 2026-12-25 — Markdown editor with live preview, multi-note management and autosave. Zero dependencies.
+- **[discord-embed-builder-pro](https://github.com/kasapdev/discord-embed-builder-pro)** — last pushed 2026-12-25 — Design rich Discord embeds visually with live preview and JSON webhook export. Pure Vanilla JS.
+- **[qr-generator-pro](https://github.com/kasapdev/qr-generator-pro)** — last pushed 2026-12-25 — Beautiful QR codes for URLs, WiFi, email, phone and SMS. PNG and SVG export. 100 percent offline Vanilla JS.
+- **[password-generator-pro](https://github.com/kasapdev/password-generator-pro)** — last pushed 2026-12-25 — Cryptographically-secure password generator with live strength and entropy analysis. Vanilla JS, no frameworks.
+- **[uuid-generator-pro](https://github.com/kasapdev/uuid-generator-pro)** — last pushed 2026-12-25 — Generate UUID v4 and ULID identifiers in bulk, with a real manual RFC4122 fallback and a from-scratch ULID implementation. Vanilla JS, no frameworks.
 <!--RECENT:END-->
+
+</details>
+
+## Contact
+
+For project discussions, technical collaboration or career opportunities:
+
+- **Website:** [kasapdev.com.tr](https://kasapdev.com.tr)
+- **LinkedIn:** [kayrakasapoglu](https://www.linkedin.com/in/kayrakasapoglu)
+- **Discord:** `kasapdev`
+
+<sub>For a repository-specific bug or proposal, use that project’s issue tracker.</sub>
 
 <br>
 
-<div align="center">
-
-*"The best tool is the one that gets out of your way."*
-
-**Scalable systems by day · Zero-dependency tools by night**
-
-</div>
-
-<img src="assets/footer.svg" alt="" width="100%">
+<img src="assets/footer.svg" alt="Built in Türkiye. Shared on GitHub." width="100%">

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="376" viewBox="0 0 1280 376" role="img" aria-labelledby="title desc">
+<title id="title">Kayra — kasapdev</title><desc id="desc">Backend systems, infrastructure and developer tools. Software developer based in Türkiye.</desc>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d7e0d8" stroke-width=".6"/></pattern></defs>
+<rect width="1280" height="376" rx="18" fill="#f5f6f2"/>
+<rect x="1" y="1" width="1278" height="374" rx="17" fill="none" stroke="#d7e0d8"/>
+<path d="M48 68H1232" stroke="#d7e0d8"/>
+<text x="48" y="43" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#15231c">KASAPDEV</text>
+<text x="1232" y="43" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="12" letter-spacing="1.5" fill="#52645a">SOFTWARE DEVELOPER / TÜRKİYE</text>
+<text x="48" y="127" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="16" fill="#52645a">Hi, I’m Kayra.</text>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-1.7" fill="#15231c">
+<text x="45" y="188">Backend systems.</text>
+<text x="45" y="246">Infrastructure.</text>
+<text x="45" y="304" fill="#216e43">Developer tools.</text>
+</g>
+<rect x="773" y="97" width="459" height="231" rx="12" fill="#ffffff" stroke="#d7e0d8"/>
+<rect x="773" y="97" width="459" height="231" rx="12" fill="url(#grid)" opacity=".38"/>
+<text x="799" y="127" font-family="ui-monospace,Consolas,monospace" font-size="11" letter-spacing="2" fill="#52645a">ENGINEERING FOCUS</text>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="17" fill="#15231c">
+<text x="830" y="169">APIs &amp; application architecture</text><text x="830" y="211">MTA / FiveM platforms</text><text x="830" y="253">Self-hosted infrastructure</text><text x="830" y="295">Small, inspectable libraries</text></g>
+<g font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#216e43"><text x="799" y="168">01</text><text x="799" y="210">02</text><text x="799" y="252">03</text><text x="799" y="294">04</text></g>
+<path d="M799 183H1206M799 225H1206M799 267H1206" stroke="#d7e0d8"/>
+<text x="48" y="351" font-family="ui-monospace,Consolas,monospace" font-size="10" letter-spacing="1.5" fill="#52645a">KAYRA / KASAPDEV</text>
+<text x="1232" y="351" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="10" letter-spacing="1.5" fill="#52645a">PROFILE — 2026</text>
+</svg>
