@@ -369,11 +369,11 @@ Individual browser utilities with source code and demos. Features and network re
 <summary><strong>Recently updated public projects</strong></summary>
 
 <!--RECENT:START-->
+- **[kasapdev](https://github.com/kasapdev/kasapdev)** — last pushed 2026-12-25 — GitHub profile README - kasapdev
 - **[markdown-notepad-pro](https://github.com/kasapdev/markdown-notepad-pro)** — last pushed 2026-12-25 — Markdown editor with live preview, multi-note management and autosave. Zero dependencies.
 - **[discord-embed-builder-pro](https://github.com/kasapdev/discord-embed-builder-pro)** — last pushed 2026-12-25 — Design rich Discord embeds visually with live preview and JSON webhook export. Pure Vanilla JS.
 - **[qr-generator-pro](https://github.com/kasapdev/qr-generator-pro)** — last pushed 2026-12-25 — Beautiful QR codes for URLs, WiFi, email, phone and SMS. PNG and SVG export. 100 percent offline Vanilla JS.
 - **[password-generator-pro](https://github.com/kasapdev/password-generator-pro)** — last pushed 2026-12-25 — Cryptographically-secure password generator with live strength and entropy analysis. Vanilla JS, no frameworks.
-- **[uuid-generator-pro](https://github.com/kasapdev/uuid-generator-pro)** — last pushed 2026-12-25 — Generate UUID v4 and ULID identifiers in bulk, with a real manual RFC4122 fallback and a from-scratch ULID implementation. Vanilla JS, no frameworks.
 <!--RECENT:END-->
 
 </details>
