@@ -15,11 +15,28 @@
 
 ## The engineer behind the code
 
-I'm **Kayra**, a backend & full-stack developer based in **Türkiye** and the founder of **[VitrinX](https://vitrinx.net)**.
+I'm **Kayra**, a backend & full-stack developer based in **Türkiye**, currently building **[EduMin](https://edumin.app)**.
 
 I build the software behind applications: APIs, game-server platforms, hosting infrastructure and developer tools. My repositories also explore the internals of storage engines, data structures and distributed coordination.
 
 **My approach:** follow the data, make failure paths explicit, and keep the implementation understandable.
+
+<br>
+
+## Current focus: EduMin
+
+My main focus is **[EduMin](https://edumin.app)** — an educational platform for children aged **3–12**, bringing together learning games, subject practice and progress tracking for families and teachers.
+
+<a href="https://edumin.app">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/project-edumin-mobile-light.svg">
+  <source media="(max-width: 640px)" srcset="assets/project-edumin-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-edumin-light.svg">
+  <img src="assets/project-edumin.svg" alt="EduMin — Educational games, practice and progress tracking for ages 3–12. Web and Android." width="100%">
+</picture>
+</a>
+
+**[Explore EduMin ↗](https://edumin.app)**
 
 <br>
 
