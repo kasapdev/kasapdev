@@ -65,10 +65,8 @@ Four projects across operations, storage, developer workflows and distributed sy
 
 **Also in the workshop**
 
-| Project | Purpose | Explore |
-|:---|:---|:---|
-| **Hosting & infrastructure tools** | Uptime monitoring, migrations, certificate tracking and nginx checks. | [Source ↗](https://github.com/kasapdev/kasap-hosting-infra-tools) |
-| **JSON Formatter Pro** | Format, validate and inspect JSON with syntax highlighting. | [Source ↗](https://github.com/kasapdev/json-formatter-pro) · [Live tool ↗](https://kasapdev.github.io/json-formatter-pro/) |
+- **[Hosting & infrastructure tools ↗](https://github.com/kasapdev/kasap-hosting-infra-tools)** — Uptime monitoring, migrations, certificate tracking and nginx checks.
+- **[JSON Formatter Pro ↗](https://github.com/kasapdev/json-formatter-pro)** — Format, validate and inspect JSON with syntax highlighting. [Open the tool ↗](https://kasapdev.github.io/json-formatter-pro/)
 
 <br>
 
