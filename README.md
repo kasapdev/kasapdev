@@ -1,40 +1,98 @@
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/banner-mobile-light.svg">
-  <source media="(max-width: 640px)" srcset="assets/banner-mobile.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner.svg" alt="Kayra, kasapdev — backend, infrastructure and developer tools" width="100%">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/studio-hero-mobile-light.svg">
+  <source media="(max-width: 640px)" srcset="assets/studio-hero-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/studio-hero-light.svg">
+  <img src="assets/studio-hero.svg" alt="Kayra Kasapoğlu — backend and full-stack developer. Systems thinking. Practical software." width="100%">
 </picture>
 
 <p align="center">
-  <a href="#what-i-build">Focus</a> ·
-  <a href="#selected-work">Selected work</a> ·
-  <a href="#engineering-stack">Stack</a> ·
-  <a href="#project-directory">Project directory</a> ·
-  <a href="#github-snapshot">Activity</a> ·
-  <a href="#contact">Contact</a>
+  <a href="https://kasapdev.com.tr"><strong>Portfolio ↗</strong></a> &nbsp; / &nbsp;
+  <a href="#selected-work">Selected work</a> &nbsp; / &nbsp;
+  <a href="#engineering-toolkit">Toolkit</a> &nbsp; / &nbsp;
+  <a href="#repository-index">Repository index</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/kayrakasapoglu"><strong>LinkedIn ↗</strong></a>
 </p>
 
-# Hi, I’m Kayra.
+## The engineer behind the code
 
-**Backend & full-stack developer based in Türkiye. Founder of [VitrinX](https://vitrinx.net).**
+I'm **Kayra**, a backend & full-stack developer based in **Türkiye** and the founder of **[VitrinX](https://vitrinx.net)**.
 
-I build APIs, game-server systems and the tools that keep them running. My work spans
-**MTA / FiveM platforms, hosting infrastructure, developer utilities and small libraries**
-in TypeScript, PHP, Java, Rust and Go.
+I build the software behind applications: APIs, game-server platforms, hosting infrastructure and developer tools. My repositories also explore the internals of storage engines, data structures and distributed coordination.
 
-I like clear boundaries, understandable data flows and software I can inspect and maintain.
-The repositories below range from practical applications to focused systems experiments.
+**My approach:** follow the data, make failure paths explicit, and keep the implementation understandable.
 
-**[Portfolio ↗](https://kasapdev.com.tr)** &nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/kayrakasapoglu)** &nbsp; **[Browse repositories ↗](https://github.com/kasapdev?tab=repositories)**
+<br>
 
-## What I build
+## Selected work
 
-| Area | Work I focus on |
+Four projects across operations, storage, developer workflows and distributed systems. Each card opens the source.
+
+<a href="https://github.com/kasapdev/server-warden">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/project-server-warden-mobile-light.svg">
+  <source media="(max-width: 640px)" srcset="assets/project-server-warden-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-server-warden-light.svg">
+  <img src="assets/project-server-warden.svg" alt="Server Warden — A control room for long-running services. Supervision, resource monitoring, logs and backups." width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/kasapdev/rs-lsmtree">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/project-rs-lsmtree-mobile-light.svg">
+  <source media="(max-width: 640px)" srcset="assets/project-rs-lsmtree-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-rs-lsmtree-light.svg">
+  <img src="assets/project-rs-lsmtree.svg" alt="LSM-tree Store — Storage internals, built from the ground up. SSTables, tombstones and compaction in Rust." width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/kasapdev/kasap-ai-tools">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/project-kasap-ai-tools-mobile-light.svg">
+  <source media="(max-width: 640px)" srcset="assets/project-kasap-ai-tools-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-kasap-ai-tools-light.svg">
+  <img src="assets/project-kasap-ai-tools.svg" alt="Kasap AI Tools — A shared core for practical AI tooling. Discord, game development, logistics and commerce." width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/kasapdev/rs-raftlite">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/project-rs-raftlite-mobile-light.svg">
+  <source media="(max-width: 640px)" srcset="assets/project-rs-raftlite-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-rs-raftlite-light.svg">
+  <img src="assets/project-rs-raftlite.svg" alt="Raft Lite — A focused experiment in coordination. Leader election and log replication, simulated." width="100%">
+</picture>
+</a>
+
+**Also in the workshop**
+
+| Project | Purpose | Explore |
+|:---|:---|:---|
+| **Hosting & infrastructure tools** | Uptime monitoring, migrations, certificate tracking and nginx checks. | [Source ↗](https://github.com/kasapdev/kasap-hosting-infra-tools) |
+| **JSON Formatter Pro** | Format, validate and inspect JSON with syntax highlighting. | [Source ↗](https://github.com/kasapdev/json-formatter-pro) · [Live tool ↗](https://kasapdev.github.io/json-formatter-pro/) |
+
+<br>
+
+## Engineering toolkit
+
+| Build | Work with |
 |:---|:---|
-| **Backend systems** | REST APIs, application architecture, integrations, MySQL and data modeling. |
-| **Game-server platforms** | MTA / FiveM modules, event-driven services and server-side tooling. |
-| **Infrastructure** | Linux services, process supervision, hosting operations and deployment automation. |
-| **Libraries & tools** | Storage and distributed-systems experiments, standalone libraries and browser utilities. |
+| **Applications & APIs** | <code>TypeScript</code> <code>JavaScript</code> <code>Node.js</code> <code>PHP</code> <code>Java</code> |
+| **Systems & libraries** | <code>Rust</code> <code>Go</code> · storage, indexing, caching and coordination |
+| **Game-server platforms** | <code>Lua</code> <code>MTA</code> <code>FiveM</code> · server modules and integrations |
+| **Infrastructure & data** | <code>Linux</code> <code>nginx</code> <code>systemd</code> <code>PM2</code> <code>MySQL</code> |
+| **Delivery & maintenance** | <code>Git</code> <code>GitHub Actions</code> <code>pnpm</code> · regression tests and automation |
+
+### What I care about
+
+- **Understandable systems.** Clear boundaries, visible state and data flows that can be traced.
+- **Useful tools.** Small interfaces that solve a concrete task with a direct path to the result.
+- **Maintainable code.** Focused modules, explicit edge cases and tests that capture real behavior.
+
+<br>
+
+## Repository index
+
+A map of my original public projects. Explore the collections below for source code and individual demos.
 
 <!--COUNTS:START-->
 | **45** | **23** | **15** | **12** |
@@ -42,71 +100,7 @@ The repositories below range from practical applications to focused systems expe
 | browser utilities | Rust & Go libraries | PHP & Java libraries | TypeScript tool repos |
 <!--COUNTS:END-->
 
-<sub>Repository groups count original public repositories, excluding forks. Counts and activity are maintained by my profile workflow.</sub>
-
-## Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/kasapdev/server-warden">Server Warden</a></h3>
-  <p><strong>Operate long-running services.</strong></p>
-  <p>A self-hosted supervisor and dashboard for game servers, bots and workers. Restart policies, resource monitoring, logs and scheduled backups.</p>
-  <p><sub>TypeScript · operations</sub></p>
-  <p><a href="https://github.com/kasapdev/server-warden">Explore repository ↗</a></p>
-</td>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/kasapdev/rs-lsmtree">LSM-tree store</a></h3>
-  <p><strong>Understand the storage engine.</strong></p>
-  <p>A dependency-free Rust key-value store with SSTables, tombstone deletes and compaction. An implementation of the storage concepts I want to understand.</p>
-  <p><sub>Rust · storage</sub></p>
-  <p><a href="https://github.com/kasapdev/rs-lsmtree">Explore repository ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/kasapdev/kasap-ai-tools">Kasap AI Tools</a></h3>
-  <p><strong>Connect AI to practical workflows.</strong></p>
-  <p>A shared agent core with Discord support, game-development assistance, logistics tools and e-commerce utilities.</p>
-  <p><sub>TypeScript · AI tooling</sub></p>
-  <p><a href="https://github.com/kasapdev/kasap-ai-tools">Explore repository ↗</a></p>
-</td>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/kasapdev/rs-raftlite">Raft Lite</a></h3>
-  <p><strong>Explore distributed coordination.</strong></p>
-  <p>A scoped, deterministically simulated Raft core focused on leader election and log replication.</p>
-  <p><sub>Rust · distributed systems</sub></p>
-  <p><a href="https://github.com/kasapdev/rs-raftlite">Explore repository ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/kasapdev/kasap-hosting-infra-tools">Hosting &amp; infrastructure</a></h3>
-  <p><strong>Make infrastructure easier to run.</strong></p>
-  <p>Uptime monitoring, cPanel migration assistance, certificate renewal tracking and nginx configuration checks.</p>
-  <p><sub>TypeScript · infrastructure</sub></p>
-  <p><a href="https://github.com/kasapdev/kasap-hosting-infra-tools">Explore repository ↗</a></p>
-</td>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/kasapdev/json-formatter-pro">JSON Formatter Pro</a></h3>
-  <p><strong>Keep everyday tools close.</strong></p>
-  <p>Format, validate and inspect JSON in the browser with syntax highlighting. A small utility with a direct, usable interface.</p>
-  <p><sub>JavaScript · browser utility</sub></p>
-  <p><a href="https://github.com/kasapdev/json-formatter-pro">Explore repository ↗</a> · <a href="https://kasapdev.github.io/json-formatter-pro/">Open tool ↗</a></p>
-</td>
-</tr>
-</table>
-
-## Engineering stack
-
-| Layer | Technologies |
-|:---|:---|
-| **Application development** | `TypeScript` `JavaScript` `Node.js` `PHP` `Java` |
-| **Systems & game servers** | `Rust` `Go` `Lua` `MTA` `FiveM` |
-| **Data & operations** | `MySQL` `Linux` `nginx` `systemd` `PM2` |
-| **Delivery** | `Git` `GitHub Actions` `pnpm` `Automated tests` |
-
-## Project directory
+<sub>Counts exclude forks and are refreshed by my profile workflow.</sub>
 
 <details>
 <summary><strong>Systems & backend libraries</strong> — Rust, Go, PHP and Java</summary>
@@ -343,9 +337,25 @@ Individual browser utilities with source code and demos. Features and network re
 
 </details>
 
-## GitHub snapshot
+<br>
 
-<sub>Generated from GitHub API data by <a href="https://github.com/kasapdev/kasap-profile-tools">kasap-profile-tools</a>. Language shares describe repository bytes, not a measure of proficiency.</sub>
+## From the workbench
+
+<details>
+<summary><strong>Recent repository activity</strong> — expand the latest updates</summary>
+
+<!--RECENT:START-->
+- **[kasapdev](https://github.com/kasapdev/kasapdev)** — last pushed 2026-12-25 — GitHub profile README - kasapdev
+- **[markdown-notepad-pro](https://github.com/kasapdev/markdown-notepad-pro)** — last pushed 2026-12-25 — Markdown editor with live preview, multi-note management and autosave. Zero dependencies.
+- **[discord-embed-builder-pro](https://github.com/kasapdev/discord-embed-builder-pro)** — last pushed 2026-12-25 — Design rich Discord embeds visually with live preview and JSON webhook export. Pure Vanilla JS.
+- **[qr-generator-pro](https://github.com/kasapdev/qr-generator-pro)** — last pushed 2026-12-25 — Beautiful QR codes for URLs, WiFi, email, phone and SMS. PNG and SVG export. 100 percent offline Vanilla JS.
+- **[password-generator-pro](https://github.com/kasapdev/password-generator-pro)** — last pushed 2026-12-25 — Cryptographically-secure password generator with live strength and entropy analysis. Vanilla JS, no frameworks.
+<!--RECENT:END-->
+
+</details>
+
+<details>
+<summary><strong>GitHub snapshot</strong> — repository totals and language distribution</summary>
 
 <!--STATS:START-->
 | Metric | Value |
@@ -365,29 +375,20 @@ Individual browser utilities with source code and demos. Features and network re
 | PHP | 4.5% |
 <!--STATS:END-->
 
-<details>
-<summary><strong>Recently updated public projects</strong></summary>
-
-<!--RECENT:START-->
-- **[kasapdev](https://github.com/kasapdev/kasapdev)** — last pushed 2026-12-25 — GitHub profile README - kasapdev
-- **[markdown-notepad-pro](https://github.com/kasapdev/markdown-notepad-pro)** — last pushed 2026-12-25 — Markdown editor with live preview, multi-note management and autosave. Zero dependencies.
-- **[discord-embed-builder-pro](https://github.com/kasapdev/discord-embed-builder-pro)** — last pushed 2026-12-25 — Design rich Discord embeds visually with live preview and JSON webhook export. Pure Vanilla JS.
-- **[qr-generator-pro](https://github.com/kasapdev/qr-generator-pro)** — last pushed 2026-12-25 — Beautiful QR codes for URLs, WiFi, email, phone and SMS. PNG and SVG export. 100 percent offline Vanilla JS.
-- **[password-generator-pro](https://github.com/kasapdev/password-generator-pro)** — last pushed 2026-12-25 — Cryptographically-secure password generator with live strength and entropy analysis. Vanilla JS, no frameworks.
-<!--RECENT:END-->
+<sub>Generated by <a href="https://github.com/kasapdev/kasap-profile-tools">kasap-profile-tools</a>. Language shares measure repository bytes across original public repositories, rather than proficiency. Public repository totals include forks.</sub>
 
 </details>
 
-## Contact
+<br>
+
+## Let's connect
 
 For project discussions, technical collaboration or career opportunities:
 
-- **Website:** [kasapdev.com.tr](https://kasapdev.com.tr)
-- **LinkedIn:** [kayrakasapoglu](https://www.linkedin.com/in/kayrakasapoglu)
-- **Discord:** `kasapdev`
+**[kasapdev.com.tr ↗](https://kasapdev.com.tr)** &nbsp; / &nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/kayrakasapoglu)** &nbsp; / &nbsp; Discord: <strong><code>kasapdev</code></strong>
 
-<sub>For a repository-specific bug or proposal, use that project’s issue tracker.</sub>
+<sub>For bugs and proposals about a specific repository, use its issue tracker.</sub>
 
-<br>
+---
 
-<img src="assets/footer.svg" alt="Built in Türkiye. Shared on GitHub." width="100%">
+<p align="center"><sub><strong>K / KASAPDEV</strong> &nbsp; · &nbsp; Built in Türkiye. Shared on GitHub.</sub></p>
