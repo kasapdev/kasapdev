@@ -345,11 +345,11 @@ Individual browser utilities with source code and demos. Features and network re
 <summary><strong>Recent repository activity</strong> — expand the latest updates</summary>
 
 <!--RECENT:START-->
-- **[kasapdev](https://github.com/kasapdev/kasapdev)** — last pushed 2026-12-25 — GitHub profile README - kasapdev
-- **[markdown-notepad-pro](https://github.com/kasapdev/markdown-notepad-pro)** — last pushed 2026-12-25 — Markdown editor with live preview, multi-note management and autosave. Zero dependencies.
-- **[discord-embed-builder-pro](https://github.com/kasapdev/discord-embed-builder-pro)** — last pushed 2026-12-25 — Design rich Discord embeds visually with live preview and JSON webhook export. Pure Vanilla JS.
-- **[qr-generator-pro](https://github.com/kasapdev/qr-generator-pro)** — last pushed 2026-12-25 — Beautiful QR codes for URLs, WiFi, email, phone and SMS. PNG and SVG export. 100 percent offline Vanilla JS.
-- **[password-generator-pro](https://github.com/kasapdev/password-generator-pro)** — last pushed 2026-12-25 — Cryptographically-secure password generator with live strength and entropy analysis. Vanilla JS, no frameworks.
+- **[kasapdev](https://github.com/kasapdev/kasapdev)** — last pushed 2026-12-26 — GitHub profile README - kasapdev
+- **[find-jobs](https://github.com/kasapdev/find-jobs)** — last pushed 2026-12-26
+- **[machine-labor-atlas](https://github.com/kasapdev/machine-labor-atlas)** — last pushed 2026-12-26 — Where does AI-assisted code go? Explore 131 links to 33 open-source projects, compare exact lines and reuse the data. By Anton N. Balanov · DOI 10.5281/zenodo.25456607
+- **[patchquadrant](https://github.com/kasapdev/patchquadrant)** — last pushed 2026-12-26
+- **[spokencue](https://github.com/kasapdev/spokencue)** — last pushed 2026-12-26 — Time animation, sound effects and edits to spoken words instead of timestamps
 <!--RECENT:END-->
 
 </details>
@@ -360,7 +360,7 @@ Individual browser utilities with source code and demos. Features and network re
 <!--STATS:START-->
 | Metric | Value |
 | --- | --- |
-| Public repositories | 123 |
+| Public repositories | 145 |
 | Total stars | 45 |
 
 **Top languages (by bytes across public repos):**
